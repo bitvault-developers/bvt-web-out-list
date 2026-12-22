@@ -1,0 +1,13 @@
+{
+ "note": "Free public lists. Only repositories with an open licence. We read only names and addresses, and check every site ourselves.",
+ "lists": [
+  { "repo": "alvinunreal/awesome-submitlist", "licence": "CC0-1.0" },
+  { "repo": "mmmmingos/where-to-submit-your-startup", "licence": "MIT" },
+  { "repo": "prajwal89/awesome-directories-list", "licence": "MIT" },
+  { "repo": "Sketchjar/submityourwork", "licence": "MIT" },
+  { "repo": "huangicewe/submitbench-directories", "licence": "MIT" },
+  { "repo": "ParshvLimbad/OneClickList", "licence": "MIT" },
+  { "repo": "Amplifyx-Labs/backlink-claude-skill", "licence": "MIT" }
+ ],
+ "search": ["startup directories submit", "ai tools directories submit", "saas directories list", "local business directories list", "restaurant directories list", "travel directories list", "medical directories list"]
+}

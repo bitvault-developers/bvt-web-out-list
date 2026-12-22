@@ -1,0 +1,4 @@
+node_modules
+public
+LIST-PRIVATE-KEY.txt
+*.pem
