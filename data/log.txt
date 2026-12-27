@@ -3,3 +3,4 @@
 2026-12-24: checked 330, taken out 10, back 0, new 34, forms learned 6, forms changed 0, total 2448
 2026-12-25: checked 330, taken out 0, back 0, new 22, forms learned 5, forms changed 0, total 2470
 2026-12-26: checked 330, taken out 3, back 0, new 0, forms learned 1, forms changed 0, total 2470
+2026-12-27: checked 330, taken out 5, back 0, new 12, forms learned 7, forms changed 0, total 2482
